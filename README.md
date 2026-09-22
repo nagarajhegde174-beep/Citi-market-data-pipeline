@@ -1,4 +1,4 @@
-# 📈 Citi Market Data Pipeline
+# 📈 Citi Market Data Pipeline ~
 
 ![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
